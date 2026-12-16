@@ -14,6 +14,13 @@
 /jss.bst
 /jss.cls
 /jsslogo.jpg
+/template-jdssv.pdf
+/template-jdssv.tex
+/template-jdssv.log
+/jdssv.cls
+/apalike-refs.bst
+/JDSSVlogo.pdf
+/orcidlink.sty
 
 # Test fixture build artifacts (only document.qmd is checked in)
 /tests/fixtures/*/document.tex

@@ -1,0 +1,52 @@
+---
+title: "A Short Demo Article for the Journal of Data Science, Statistics, and Visualisation"
+title-plain: "A Short Demo Article for JDSSV"
+short-title: "JDSSV Demo"
+format:
+  jdssv-pdf:
+    keep-tex: true
+author:
+  - name: First Author
+    email: first.author@example.org
+    affiliations:
+      - name: Example University
+        department: Department of Statistics
+        address: 1 Example Road
+        city: Example City
+        country: Country
+abstract: |
+  This short article shows the JDSSV Quarto format. Follow the JDSSV
+  guidelines at <https://jdssv.org> precisely and keep the {{< latex >}}
+  simple.
+keywords: [JDSSV, style guidelines, comma-separated, not capitalized, R]
+keywords-formatted: [JDSSV, style guidelines, comma-separated, not capitalized, "[R]{.proglang}"]
+bibliography: bibliography.bib
+---
+
+# Introduction {#sec-intro}
+
+Software is marked up as [R]{.proglang} and [stats]{.pkg}, with functions as [glm]{.fct}.
+Cite with `@key` [@R] and cross-reference sections as @sec-details.
+
+# Computational details {.unnumbered}
+
+The results were obtained using [R]{.proglang}.
+
+# Acknowledgements {.unnumbered}
+
+Funding and thanks go here, before the references.
+
+# Generative AI statement {.unnumbered}
+
+JDSSV requires a statement on any use of generative AI, at the end of the paper.
+
+::: {#refs}
+:::
+
+\newpage
+
+\appendix
+
+# More technical details {#sec-details}
+
+Appendices come after the references, each with its own title.

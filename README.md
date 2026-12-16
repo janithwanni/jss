@@ -1,4 +1,12 @@
-# Journal of Statistical Software (JSS)
+# Journal of Statistical Software (JSS) and JDSSV formats
+
+> **Fork note.** The `jdssv` branch adds a second format, `jdssv-pdf`, in
+> `_extensions/jdssv/` for the *Journal of Data Science, Statistics, and
+> Visualisation* (<https://jdssv.org>). It uses the official `jdssv.cls`,
+> `apalike-refs.bst` and logo from the journal's v5 template, puts table
+> captions on top and keeps `#` headings as sections. Install it with
+> `quarto add janithwanni/jss@jdssv` and see `template-jdssv.qmd`.
+> The `jss` format is unchanged from upstream.
 
 This Quarto format will help you create documents for the Journal of Statistical Software. To learn more about the Journal of Statistical Software, see [https://www.jstatsoft.org](https://www.jstatsoft.org). For more about Quarto and how to use format extensions, see <https://quarto.org/docs/journals/>.
 

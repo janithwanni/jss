@@ -1,0 +1,45 @@
+title: Journal of Data Science, Statistics, and Visualisation Format
+author: Janith Wanniarachchi (adapted from the JSS format by Charles Teague)
+version: 0.1.0
+quarto-required: ">=1.4.0"
+contributes:
+  format:
+    common:
+      filters:
+        - jdssv.lua
+      shortcodes:
+        - quarto-ext/fancy-text
+    pdf:
+      documentclass: jdssv
+      pdf-engine: pdflatex # jdssv.cls sets \pdfminorversion (pdfTeX only)
+      shift-heading-level-by: 0
+      # keep jdssv.cls's own paragraph spacing and link colours
+      # (Quarto would otherwise load parskip and use bright blue links)
+      indent: true
+      linkcolor: Blue
+      citecolor: Blue
+      urlcolor: Red
+      filecolor: Red
+      number-sections: true
+      tbl-cap-location: top
+      highlight-style: none
+      include-in-header:
+        text: |
+          \usepackage{orcidlink,lmodern}
+
+          \newcommand{\class}[1]{`\code{#1}'}
+          \newcommand{\fct}[1]{\code{#1()}}
+      fig-width: 4.9 # 6.125" * 0.8, as in the JSS template
+      fig-height: 3.675 # 4.9 * 3:4
+      template-partials:
+        - "partials/title.tex"
+        - "partials/before-body.tex"
+        - "partials/_print-address.tex"
+        - "partials/_print-author.tex"
+      cite-method: natbib
+      biblio-config: false
+      format-resources:
+        - jdssv.cls
+        - apalike-refs.bst
+        - JDSSVlogo.pdf
+        - orcidlink.sty
